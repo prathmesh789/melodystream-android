@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MelodyStream</string>
+
+    <!-- Login Activity -->
+    <string name="email_hint">Enter your email</string>
+    <string name="login_with_email">Continue with Email</string>
+    <string name="login_with_google">Continue with Google</string>
+    <string name="or_divider">OR</string>
+
+    <!-- OTP Activity -->
+    <string name="verify_otp">Verify OTP</string>
+    <string name="otp_sent">We\'ve sent a code to</string>
+    <string name="enter_otp">Enter 6-digit OTP</string>
+    <string name="verify_button">Verify</string>
+    <string name="resend_otp">Resend OTP</string>
+
+
+    <!-- Home Activity -->
+    <string name="good_evening">Good Evening</string>
+    <string name="search_hint">What do you want to listen to?</string>
+    <string name="recently_played">Recently Played</string>
+    <string name="made_for_you">Made For You</string>
+    <string name="all_songs">All Songs</string>
+    <string name="see_all">See All</string>
+
+    <!-- Player Activity -->
+    <string name="back">Back</string>
+    <string name="song_title">Song Title</string>
+    <string name="artist_name">Artist Name</string>
+    <string name="play">Play</string>
+    <string name="pause">Pause</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+    <string name="shuffle">Shuffle</string>
+    <string name="repeat">Repeat</string>
+
+    <!-- Profile Activity -->
+    <string name="profile">Profile</string>
+    <string name="edit_profile">Edit Profile Information</string>
+    <string name="upload_profile_image">Upload Profile Image</string>
+    <string name="downloaded_music">Downloaded Music</string>
+    <string name="listening_history">Listening History</string>
+    <string name="liked_songs">Liked Songs</string>
+    <string name="help_support">Help &amp; Support</string>
+    <string name="privacy_policy">Privacy Policy</string>
+    <string name="logout">Logout</string>
+    <string name="account_section">Account</string>
+    <string name="settings_section">Settings</string>
+    <string name="complete_your_profile">Complete Your Profile</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_library">Library</string>
+    <string name="nav_profile">Profile</string>
+
+
+
+</resources>
